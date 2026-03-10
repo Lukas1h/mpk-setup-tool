@@ -1,0 +1,2 @@
+rich==13.7.1
+inquirerpy==0.3.4
